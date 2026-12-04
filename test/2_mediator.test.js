@@ -18,8 +18,6 @@
     const DIST_DIR = join(__dirname, "..", "public", "dist");
     const BUNDLE_FILE = join(DIST_DIR, "bundle.min.js");
     const MAP_FILE = join(DIST_DIR, "bundle.min.js.map");
-    const MAX_TIMEOUT = 10000;
-
     const originalTypeString = robotjs.typeString.bind(robotjs);
     const originalKeyTap = robotjs.keyTap.bind(robotjs);
 
@@ -127,7 +125,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in front index", () => {
 
@@ -138,7 +136,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in front app", () => {
 
@@ -148,7 +146,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should return front app sourcemap", () => {
 
@@ -158,7 +156,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should type a string without enter", () => {
 
@@ -171,7 +169,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should type a string and skip enter when false", () => {
 
@@ -185,7 +183,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should type a string and tap enter", () => {
 
@@ -200,7 +198,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject when typeString throws an Error", () => {
 
@@ -220,7 +218,7 @@ describe("mediator", () => {
             "message": "type failed"
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject when typeString throws a non-Error", () => {
 
@@ -241,7 +239,7 @@ describe("mediator", () => {
             "message": "type failed"
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should tap a key without modifiers", () => {
 
@@ -258,7 +256,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should tap a key with all modifiers", () => {
 
@@ -284,7 +282,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should skip modifiers when false", () => {
 
@@ -305,7 +303,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject when keyTap throws an Error", () => {
 
@@ -325,7 +323,7 @@ describe("mediator", () => {
             "message": "key failed"
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should reject when keyTap throws a non-Error", () => {
 
@@ -346,6 +344,6 @@ describe("mediator", () => {
             "message": "key failed"
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
 });
